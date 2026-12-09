@@ -1,0 +1,6 @@
+{
+  "name": "NightFloat — Resident Medical Math Alarm",
+  "description": "A high-decibel bedside alarm clock for resident physicians that can only be silenced by solving complex clinical pharmacology, acid-base, and critical care math problems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
